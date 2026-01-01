@@ -1,4 +1,15 @@
-## Hi there 👋
+## Hi, I'm Ayoub 👋
+An aspiring Data science Student 
+
+
+### 🛠️ Skills
+Python 
+Java
+C/C++
+JavaScript
+SQL
+Php
+
 
 <!--
 **Ayooooub/Ayooooub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
